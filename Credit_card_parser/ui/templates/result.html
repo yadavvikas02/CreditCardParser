@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ bank }} — Extraction Result</h2>
+<table class="result-table">
+  <thead><tr><th>Field</th><th>Value</th></tr></thead>
+  <tbody>
+  {% for k,v in data.items() %}
+    <tr><td>{{ k }}</td><td>{{ v if v else 'N/A' }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+<h3>JSON Preview</h3>
+<pre class="code">{{ data|tojson(indent=2) }}</pre>
+<a class="btn" href="{{ url_for('download', name=json_file) }}">Download JSON</a>
+<a class="btn secondary" href="{{ url_for('index') }}">Back Home</a>
+{% endblock %}

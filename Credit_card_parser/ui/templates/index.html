@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Select a Bank or Upload Your Own Statement</h2>
+<form method="post" action="{{ url_for('parse_sample') }}" class="choice-form">
+  <label>Choose Bank:</label>
+  <select name="bank_choice" required>
+    <option value="">-- Select Bank --</option>
+    {% for b in banks %}
+      <option value="{{b}}">{{b}}</option>
+    {% endfor %}
+  </select>
+  <button type="submit" class="btn">Parse Sample</button>
+</form>
+
+<h3>OR Upload Your Own PDF</h3>
+<form action="{{ url_for('upload') }}" method="post" enctype="multipart/form-data" class="upload-form">
+  <input type="file" name="statement" accept=".pdf" required>
+  <button type="submit" class="btn">Upload & Parse</button>
+</form>
+{% endblock %}

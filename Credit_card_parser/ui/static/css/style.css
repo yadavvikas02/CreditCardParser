@@ -1,0 +1,93 @@
+body
+{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#0f172a;color:#e2e8f0}
+.navbar
+{
+    background:linear-gradient(90deg,#1e293b,#0f172a);
+    color:#fff;text-align:center;
+    padding:16px;
+    font-size:1.4rem;
+    font-weight:bold;
+    letter-spacing:.5px;
+    box-shadow:0 0 10px rgba(0,0,0,.5)}
+.container
+{
+    max-width:900px;
+    margin:30px auto;
+    padding:20px;background:#1e293b;
+    border-radius:10px;
+    box-shadow:0 0 20px rgba(0,0,0,.6)}
+h2,h3
+{
+    color:#38bdf8;
+    margin-top:0}
+select,input[type=file]
+{
+    background:#0f172a;
+    color:#e2e8f0;
+    border:1px solid #38bdf8;
+    padding:8px;
+    border-radius:6px;
+    margin-right:8px}
+.btn
+{
+    background:#38bdf8;
+    color:#0f172a;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+    margin-top:10px;
+    display:inline-block;
+    text-decoration:none}
+.btn:hover
+{
+    background:#67e8f9;
+    box-shadow:0 0 10px #22d3ee}
+.btn.secondary
+{
+    background:#334155;
+    color:#e2e8f0;
+    margin-left:10px}
+table.result-table
+{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px}
+table.result-table th,table.result-table td
+{
+    border:1px solid #334155;
+    padding:10px;text-align:left}
+table.result-table tr:hover
+{
+    background-color:#0b1120;
+    box-shadow:0 0 10px #38bdf8;
+    transition:0.3s}
+pre.code
+{
+    background:#0b1120;
+    color:#e0f2fe;
+    padding:10px;
+    border-radius:8px;
+    overflow:auto}
+.toast
+{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    background:#4caf50;
+    color:white;
+    padding:12px 18px;
+    border-radius:6px;
+    opacity:0;transform:translateY(20px);
+    transition:.5s;
+    z-index:2000}
+.toast.show
+{
+    opacity:1;
+    transform:translateY(0)}
+.message{display:none}
